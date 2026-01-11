@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>个人中心 - 潮玩先锋</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f4258c",
+                        "background-light": "#f8f5f7",
+                        "background-dark": "#12080d", // Darker for high contrast
+                        "card-dark": "#221019",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .mesh-gradient {
+            background: radial-gradient(at 0% 0%, rgba(244, 37, 140, 0.15) 0px, transparent 50%),
+                        radial-gradient(at 100% 0%, rgba(0, 255, 240, 0.1) 0px, transparent 50%);
+        }
+        .neon-glow {
+            box-shadow: 0 0 15px rgba(244, 37, 140, 0.4);
+        }
+        .neon-border {
+            border: 2px solid #f4258c;
+            box-shadow: 0 0 10px rgba(244, 37, 140, 0.5);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-white min-h-screen">
+<!-- Top Navigation Bar -->
+<div class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md">
+<div class="flex items-center p-4 pb-2 justify-between">
+<div class="flex size-12 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined text-2xl">settings</span>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-tight flex-1 text-center">个人中心</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex size-10 items-center justify-center rounded-full bg-transparent hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-2xl text-primary">share</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Profile Header Section -->
+<div class="relative mesh-gradient overflow-hidden pt-6">
+<div class="flex flex-col items-center px-4">
+<!-- Avatar with Neon Glow -->
+<div class="relative">
+<div class="size-32 rounded-full p-1 neon-border">
+<div class="w-full h-full rounded-full bg-cover bg-center border-4 border-background-dark" data-alt="Trendy 3D character avatar with futuristic glasses" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDSnYa_k20zCTligC98sBr_WuZvYRBhqVuZDpmbdXcykdM85QoMN1Ewe7re1GuToG5rC9tjfne0YWX1RGbCWRHQPvYHWdCm4sWpRNDOXjMr_7ZurmK_NL2Ty8mfdw5lfcsGvmDuKG9hkAq28Y8PaopXyKWkoudXwP4zD0uIEAH7sHKFAzbGL5er2l-HU96Br2azx_ekWltgfxr8npVrZbNtP53S_PQLSKmrgTRHkhROt46tZYaka9uewX0dw60c7q5oHzg7U6V4L8w');">
+</div>
+</div>
+<div class="absolute bottom-1 right-1 bg-primary size-8 rounded-full flex items-center justify-center border-2 border-background-dark">
+<span class="material-symbols-outlined text-white text-sm">verified</span>
+</div>
+</div>
+<!-- User Info -->
+<div class="mt-4 text-center">
+<p class="text-2xl font-bold tracking-tight">潮玩先锋_001</p>
+<div class="flex items-center gap-2 mt-1 justify-center">
+<span class="px-2 py-0.5 bg-primary/20 text-primary text-[10px] font-bold rounded-full uppercase tracking-widest">Pro Member</span>
+<p class="text-slate-500 dark:text-primary/70 text-sm font-medium">盲盒收藏家 | 潮流合伙人</p>
+</div>
+</div>
+<!-- Stats Bar -->
+<div class="flex w-full gap-3 mt-8 max-w-md">
+<div class="flex flex-1 flex-col gap-1 rounded-xl bg-white/5 backdrop-blur-sm border border-white/10 p-4 items-center transition-transform hover:scale-105">
+<p class="text-primary text-2xl font-black">128</p>
+<p class="text-slate-400 text-xs font-bold uppercase tracking-tighter">收藏</p>
+</div>
+<div class="flex flex-1 flex-col gap-1 rounded-xl bg-white/5 backdrop-blur-sm border border-white/10 p-4 items-center transition-transform hover:scale-105">
+<p class="text-white text-2xl font-black">256</p>
+<p class="text-slate-400 text-xs font-bold uppercase tracking-tighter">关注</p>
+</div>
+<div class="flex flex-1 flex-col gap-1 rounded-xl bg-white/5 backdrop-blur-sm border border-white/10 p-4 items-center transition-transform hover:scale-105">
+<p class="text-white text-2xl font-black">12</p>
+<p class="text-slate-400 text-xs font-bold uppercase tracking-tighter">动态</p>
+</div>
+</div>
+<button class="mt-6 flex min-w-[140px] cursor-pointer items-center justify-center rounded-full h-11 px-8 bg-primary text-white text-sm font-bold shadow-lg shadow-primary/30 transition-all hover:brightness-110 active:scale-95">
+                编辑资料
+            </button>
+</div>
+</div>
+<!-- My Orders Section (Horizontal Icons) -->
+<div class="mt-10 px-4">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-lg font-bold">我的订单</h3>
+<span class="text-xs text-primary font-bold">查看全部 ›</span>
+</div>
+<div class="flex justify-between items-center bg-card-dark/40 rounded-2xl p-6 border border-white/5">
+<div class="flex flex-col items-center gap-2">
+<div class="size-12 rounded-2xl bg-primary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">payments</span>
+</div>
+<span class="text-xs font-medium">待付款</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="size-12 rounded-2xl bg-primary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">package_2</span>
+</div>
+<span class="text-xs font-medium">待发货</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="size-12 rounded-2xl bg-primary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">local_shipping</span>
+</div>
+<span class="text-xs font-medium">待收货</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="size-12 rounded-2xl bg-primary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">chat_bubble</span>
+</div>
+<span class="text-xs font-medium">待评价</span>
+</div>
+</div>
+</div>
+<!-- My Blind Box Wall (Image Grid) -->
+<div class="mt-10 px-4">
+<h3 class="text-lg font-bold mb-4">我的盲盒墙</h3>
+<div class="grid grid-cols-2 gap-4">
+<div class="group relative overflow-hidden rounded-2xl aspect-[4/5] bg-card-dark border border-white/5">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="3D pink futuristic vinyl toy collectible" style="background-image: linear-gradient(180deg, transparent 60%, rgba(0,0,0,0.8) 100%), url('https://lh3.googleusercontent.com/aida-public/AB6AXuCmufVS_x9O-oGuhIlM9lNsP1kv_NWLBZGPjfTIKBY54HbLnK4fqysjxeKx_9xep6pvgA4j94qN4EYb6nb3QRfTCMOAoZWz7oRrPbVC4DhHt4Vykf5L7ExRUl6oJY5W8HQzrE0sxpDhtYkxml0zZUn6fO3Ht1opH3mxmoxrglEtRwrl2rUYT6c3IzENSX48adbNnjVRbSb2OaapQsa0fJzn0xTHcaLIXAumTZ1lhvQ7fxdwYxTPWiYwsneElVq6byqQfY_kAYE_1_U');"></div>
+<div class="absolute bottom-3 left-3">
+<p class="text-white text-sm font-bold">SKULLPANDA</p>
+<p class="text-primary text-[10px] font-bold uppercase">Mythology Edition</p>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-2xl aspect-[4/5] bg-card-dark border border-white/5">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="3D blue space themed designer toy" style="background-image: linear-gradient(180deg, transparent 60%, rgba(0,0,0,0.8) 100%), url('https://lh3.googleusercontent.com/aida-public/AB6AXuASVjSQljpdPyuTA0giz6QlX6CBmRl5MHQjen78MozalIdKz2tPUJxzJiWNVO2K6qkIp00Qt_iGBrTaeZVCXQVwgdTVG07waDVjokxNeRiEPuBdXF2AX6nvkSdAr6zyc7r_tt0XMETwdBvjB_DKCj6YS4RA_gB-ZSskEzzIi7rjHhO3Ec5GfSq739i0kiPD9CvAe1oNzlXQrZNNP0e7GxUqwlQLa_VJe2DDNkpPVwesW_HfJwDkrIXRi-1uVGQWN0oqcPWyMPpYIq0');"></div>
+<div class="absolute bottom-3 left-3">
+<p class="text-white text-sm font-bold">DIMOO</p>
+<p class="text-primary text-[10px] font-bold uppercase">Galaxy Series</p>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-2xl aspect-[4/5] bg-card-dark border border-white/5">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="Cyberpunk style yellow robot toy" style="background-image: linear-gradient(180deg, transparent 60%, rgba(0,0,0,0.8) 100%), url('https://lh3.googleusercontent.com/aida-public/AB6AXuCPQkl1B7f61hu6fVsG5MPsF3sqqeAab_hCjxOsiJHX_wkqsIodjuX5d6s5DZFZSsWSdmQ8PGsLGxmW5yDH1vSY6AdCOyTQuQwXGC8x5R-hGofwZLM9QpNa1lsR4r4daAxaYhVwYoHYp9jUidBXPl_OW4WMS20ReqhMgdngMAO8sZ1-c2sFBiQnOcL7Pi3u1bYx6PuO_tZ0Dib8JNCWOik7FgpJ1htnIIdge7sKQDuVjpL1rsyQBtTt6dZHLY4DKf1aQP5O9wdymzs');"></div>
+<div class="absolute bottom-3 left-3">
+<p class="text-white text-sm font-bold">MOLLY</p>
+<p class="text-primary text-[10px] font-bold uppercase">Cyber Street</p>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-2xl aspect-[4/5] bg-card-dark border border-white/5">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="Cute 3D animal designer vinyl toy" style="background-image: linear-gradient(180deg, transparent 60%, rgba(0,0,0,0.8) 100%), url('https://lh3.googleusercontent.com/aida-public/AB6AXuD-Ncaj3G8PEpKKayytPYsRijwqjdSf8pQytBkn9Q1tNYAxJR2ofuxj-vc9-WrEq6LCTpMFOfYlabIWnCHU879cE69Wpy-eeBeVzCm0Mywk3g4zucOxIjcNbvehV51GOXti-37zGTH3Z6bvS5DKbiBw38yhuiYcap9LFBdbDTqR1RtrxKgVM_BkQ8WlQ6t476kryN0Pdd40CSS1njsP_m92G_I3DsliwhexGtdRc6QevzSseIxukFA5DtGGSytpCuug7dHZ7fDRQ5M');"></div>
+<div class="absolute bottom-3 left-3">
+<p class="text-white text-sm font-bold">LABUBU</p>
+<p class="text-primary text-[10px] font-bold uppercase">Forest Party</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Menu List -->
+<div class="mt-10 px-4 space-y-2">
+<div class="flex items-center gap-4 p-4 bg-card-dark/30 hover:bg-card-dark/60 rounded-2xl border border-white/5 transition-colors cursor-pointer group">
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform">person</span>
+<span class="flex-1 font-medium">账号设置</span>
+<span class="material-symbols-outlined text-slate-600">chevron_right</span>
+</div>
+<div class="flex items-center gap-4 p-4 bg-card-dark/30 hover:bg-card-dark/60 rounded-2xl border border-white/5 transition-colors cursor-pointer group">
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform">location_on</span>
+<span class="flex-1 font-medium">收货地址</span>
+<span class="material-symbols-outlined text-slate-600">chevron_right</span>
+</div>
+<div class="flex items-center gap-4 p-4 bg-card-dark/30 hover:bg-card-dark/60 rounded-2xl border border-white/5 transition-colors cursor-pointer group">
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform">help_center</span>
+<span class="flex-1 font-medium">帮助中心</span>
+<span class="material-symbols-outlined text-slate-600">chevron_right</span>
+</div>
+<div class="flex items-center gap-4 p-4 bg-card-dark/30 hover:bg-card-dark/60 rounded-2xl border border-white/5 transition-colors cursor-pointer group">
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform">info</span>
+<span class="flex-1 font-medium">关于我们</span>
+<span class="material-symbols-outlined text-slate-600">chevron_right</span>
+</div>
+</div>
+<!-- Exit Button -->
+<div class="mt-12 px-4 mb-32">
+<button class="w-full py-4 rounded-full border-2 border-primary text-primary font-black uppercase tracking-widest text-sm hover:bg-primary/5 transition-all neon-glow">
+            退出登录
+        </button>
+</div>
+<!-- Bottom Tab Bar -->
+
+<!-- iOS Home Indicator Spacing -->
+<div class="h-2"></div>
+</div>
+</body></html>
