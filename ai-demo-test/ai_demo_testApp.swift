@@ -11,7 +11,7 @@ import SwiftUI
 struct ai_demo_testApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            Login03()
         }
     }
 }
